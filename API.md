@@ -1,11 +1,21 @@
 Working on coverage for the existing `v1` API documented here https://www.openbrewerydb.org/documentation.
 
+## About
+
+Returns information on the API including count of breweries in the database and the last time the dataset was updated.
+
+Request type: `get`
+
+```
+http://obdb-api.alexjustesen.com/v1/about
+```
+
 ## Get brewery
 
 Request type: `get`
 
 ```
-http://obdb-api.alexjustesen.com/breweries/{id}
+http://obdb-api.alexjustesen.com/v1/breweries/{id}
 ```
 
 ## Random brewery
@@ -13,7 +23,7 @@ http://obdb-api.alexjustesen.com/breweries/{id}
 Request type: `get`
 
 ```
-http://obdb-api.alexjustesen.com/breweries/random
+http://obdb-api.alexjustesen.com/v1/breweries/random
 ```
 
 ## List breweries
@@ -21,7 +31,7 @@ http://obdb-api.alexjustesen.com/breweries/random
 Request type: `get`
 
 ```
-http://obdb-api.alexjustesen.com/breweries
+http://obdb-api.alexjustesen.com/v1/breweries
 ```
 
 ### Parameters
@@ -35,7 +45,7 @@ http://obdb-api.alexjustesen.com/breweries
 - Fields: `id`, `name`, `city`, `province`, `country`, `postal_code`, `type`
 
 ```
-http://obdb-api.alexjustesen.com/breweries?filter[province]=Connecticut&filter[city]=Hartford
+http://obdb-api.alexjustesen.com/v1/breweries?filter[province]=Connecticut&filter[city]=Hartford
 ```
 
 ### Sort
@@ -46,5 +56,5 @@ Default sort order is `asc`, to use desc append a `-` to the field: example `-na
 - Fields: `id`, `name`, `city`, `province`, `country`, `postal_code`, `type`
 
 ```
-http://obdb-api.alexjustesen.com/breweries?sort=province&sort=city
+http://obdb-api.alexjustesen.com/v1/breweries?sort=province&sort=city
 ```
