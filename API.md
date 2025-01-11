@@ -18,14 +18,6 @@ Request type: `get`
 https://obdb-api.alexjustesen.com/v1/breweries/{id}
 ```
 
-## Random brewery
-
-Request type: `get`
-
-```
-https://obdb-api.alexjustesen.com/v1/breweries/random
-```
-
 ## List breweries
 
 Request type: `get`
@@ -57,4 +49,23 @@ Default sort order is `asc`, to use desc append a `-` to the field: example `-na
 
 ```
 https://obdb-api.alexjustesen.com/v1/breweries?sort=province&sort=city
+```
+
+## Random brewery
+
+Request type: `get`
+
+```
+https://obdb-api.alexjustesen.com/v1/breweries/random
+```
+
+## Autocomplete
+
+- Query string parameter should be url encoded.
+- Max of 15 results returned.
+
+Request type: `get`
+
+```
+https://obdb-api.alexjustesen.com/v1/breweries/autocomplete?query=Broad%20Brook
 ```
