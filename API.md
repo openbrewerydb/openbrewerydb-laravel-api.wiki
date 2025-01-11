@@ -7,7 +7,7 @@ Returns information on the API including count of breweries in the database and 
 Request type: `get`
 
 ```
-http://obdb-api.alexjustesen.com/v1/about
+https://obdb-api.alexjustesen.com/about
 ```
 
 ## Get brewery
@@ -15,7 +15,7 @@ http://obdb-api.alexjustesen.com/v1/about
 Request type: `get`
 
 ```
-http://obdb-api.alexjustesen.com/v1/breweries/{id}
+https://obdb-api.alexjustesen.com/v1/breweries/{id}
 ```
 
 ## Random brewery
@@ -23,7 +23,7 @@ http://obdb-api.alexjustesen.com/v1/breweries/{id}
 Request type: `get`
 
 ```
-http://obdb-api.alexjustesen.com/v1/breweries/random
+https://obdb-api.alexjustesen.com/v1/breweries/random
 ```
 
 ## List breweries
@@ -31,7 +31,7 @@ http://obdb-api.alexjustesen.com/v1/breweries/random
 Request type: `get`
 
 ```
-http://obdb-api.alexjustesen.com/v1/breweries
+https://obdb-api.alexjustesen.com/v1/breweries
 ```
 
 ### Parameters
@@ -45,7 +45,7 @@ http://obdb-api.alexjustesen.com/v1/breweries
 - Fields: `id`, `name`, `city`, `province`, `country`, `postal_code`, `type`
 
 ```
-http://obdb-api.alexjustesen.com/v1/breweries?filter[province]=Connecticut&filter[city]=Hartford
+https://obdb-api.alexjustesen.com/v1/breweries?filter[province]=Connecticut&filter[city]=Hartford
 ```
 
 ### Sort
@@ -56,5 +56,5 @@ Default sort order is `asc`, to use desc append a `-` to the field: example `-na
 - Fields: `id`, `name`, `city`, `province`, `country`, `postal_code`, `type`
 
 ```
-http://obdb-api.alexjustesen.com/v1/breweries?sort=province&sort=city
+https://obdb-api.alexjustesen.com/v1/breweries?sort=province&sort=city
 ```
