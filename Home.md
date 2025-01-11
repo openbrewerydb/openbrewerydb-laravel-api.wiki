@@ -7,5 +7,6 @@ Welcome to the obdb-api wiki!
 
 ### 💻 Tech-stack
 
-- Laravel
-- Sqlite
+- Laravel (backend)
+- Sqlite (database)
+- MeiliSearch (full-text search for `/search` and `/autocomplete`)
