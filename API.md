@@ -59,6 +59,16 @@ Request type: `get`
 https://obdb-api.alexjustesen.com/v1/breweries/random
 ```
 
+## Search
+
+- Query string parameter should be url encoded.
+
+Request type: `get`
+
+```
+https://obdb-api.alexjustesen.com/v1/breweries/search?query=Broad%20Brook
+```
+
 ## Autocomplete
 
 - Query string parameter should be url encoded.
