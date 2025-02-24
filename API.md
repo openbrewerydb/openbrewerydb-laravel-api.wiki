@@ -71,11 +71,4 @@ https://obdb-api.alexjustesen.com/v1/breweries/search?query=Broad%20Brook
 
 ## Autocomplete
 
-- Query string parameter should be url encoded.
-- Max of 15 results returned.
-
-Request type: `get`
-
-```
-https://obdb-api.alexjustesen.com/v1/breweries/autocomplete?query=Broad%20Brook
-```
+⚠️ The `/autocomplete` endpoint was removed as it is essentially a duplicate of `/search` just with less fields.
