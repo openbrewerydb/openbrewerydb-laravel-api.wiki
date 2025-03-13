@@ -2,7 +2,7 @@ While deviations from the currently implementation are avoided in some cases we'
 
 ### ⬇️ Deprecations
 
-- [ ] tbd...
+- none atm
 
 ### ↔️ Deviations
 
